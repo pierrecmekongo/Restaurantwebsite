@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nama`s Kitchen - Reservation</title>
+    <link rel="stylesheet" href="reservation.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="logo.jpeg" alt="logo">
+        </div>
+        <div class="nav-links">
+            <nav><a href="index.html">Home</a></nav>
+            <nav><a href="menu.html">Dishes</a></nav>
+            <nav><a href="reservation.html">Reservation</a></nav>  
+        </div>
+        <div class="button">
+            <button type="button">Login</button>
+            <button type="button">Register</button>
+        </div>
+    </header>
+    <h1>TABLE RESERVATION</h1>
+    <P>Book your table at mama`s kitchen and enjoy a delicious meal with your loved ones!</P>
+    <form action="#" method="post">
+        <label>Full Name:</label><br>
+        <input type="text" name="fullname" required><br><br>
+        <label>Phone Number:</label><br>
+        <input type="tel" name="phone" required><br><br>
+        <label>Email:</label><br>
+        <input type="email" name="email" required><br><br>
+        <label>Date:</label><br>
+        <input type="date" name="date" required><br><br>
+        <label>Time:</label><br>
+        <input type="time" name="time" required><br><br>
+        <label>Number of guests:</label><br>
+        <input type="number" name="guests" min="1" max="20" required><br><br>
+        <input type="submit" value="submit reservation">
+        <input type="reset" value="clear">
+    </form>
+    <footer>
+        <p>&copy; 2026 Mama`s Kitchen </p>
+    </footer>
+</body>
+</html>
